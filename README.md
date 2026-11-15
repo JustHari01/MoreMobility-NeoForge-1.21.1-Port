@@ -28,6 +28,12 @@ gradlew build
 
 The built mod JAR is written to `build/libs/`.
 
+## Verification
+
+A clean build from this public source produced a JAR byte-identical to the prepared release (SHA-256 F30B7916E9893586F4E7FA04EED977575075CD87F49C8E03EAA869163503649B). An isolated Minecraft 1.21.1 dedicated server on NeoForge 21.1.265 loaded this port with Automobility 0.5.0.h, created a fresh world, and saved all dimensions on clean shutdown.
+
+This smoke test checks server startup and world initialization only. The Automobility dependency logged two nonfatal missing-refmap warnings. Client vehicle rendering, driving and item interactions, recipe usability, and crop-harvester behavior have not been tested. The release is Alpha.
+
 ## Credits and license
 
 The port is based on BlueShapes's MIT-licensed MoreMobility project. The original MIT license and required attribution are retained in `LICENSE`. The Netherite engine model and texture are the original MoreMobility assets. Automobility is a required separate mod and is not bundled here.
