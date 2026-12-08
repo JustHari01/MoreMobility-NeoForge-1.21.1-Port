@@ -14,7 +14,7 @@ An unofficial NeoForge port of [MoreMobility by BlueShapes](https://github.com/B
 
 - Minecraft 1.21.1.
 - NeoForge 21.1 or newer.
-- Automobility NeoForge for Minecraft 1.21.1.
+- Automobility NeoForge 0.5.0.h or newer for Minecraft 1.21.1.
 
 EMI and JEI integrations are optional and activate when the respective mod is installed.
 
