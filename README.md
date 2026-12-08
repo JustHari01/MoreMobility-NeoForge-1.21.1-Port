@@ -36,6 +36,6 @@ This smoke test checks server startup and world initialization only. The Automob
 
 ## Credits and license
 
-The port is based on BlueShapes's MIT-licensed MoreMobility project. The original MIT license and required attribution are retained in `LICENSE`. The Netherite engine model and texture are the original MoreMobility assets. Automobility is a required separate mod and is not bundled here.
+The port is based on BlueShapes's MIT-licensed MoreMobility project. The original MIT license and required attribution are retained in `LICENSE`. The upstream `.editorconfig` is also preserved; MoreMobility credits [FabPose](https://github.com/YukkuriLaboratory/FabPose) for that file. See `THIRD-PARTY-NOTICES.md` for the FabPose MIT notice. The Netherite engine model and texture are the original MoreMobility assets. Automobility is a required separate mod and is not bundled here.
 
 This unofficial port's code and release materials were prepared with AI assistance.
